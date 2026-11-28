@@ -1,0 +1,20 @@
+23:59 — BÌNH YÊN GỬI CẨM THẠCH
+
+CÁCH MỞ
+1. Giải nén toàn bộ ZIP (Extract All).
+2. Mở index.html bằng Chrome/Edge, hoặc bấm Chay_Web.bat trên Windows.
+3. Chạm/bấm vào trang lần đầu để trình duyệt cho phép phát nhạc.
+Không mở index.html ngay bên trong ZIP. Giữ nguyên thư mục assets.
+
+ĐÃ KÈM ĐẦY ĐỦ
+- Ảnh, GIF meme nền trong suốt, font Noto hỗ trợ tiếng Việt (kể cả khi không có mạng).
+- Piano nhẹ ở phần đầu; Happy Birthday music box không lời ở cảnh bánh sinh nhật.
+- Bấm Tha cho lần này hoặc Một bữa ăn mới được: phát đúng MP3 Công viên Lãm Làng do bạn cung cấp, bật ending vũ trường, meme nhảy và sàn LED.
+- Chữ ký Bình Yên.
+- Hai nút Hiệu ứng và Nhạc bật/tắt đã bỏ khỏi thanh trên. Nút nốt nhạc vẫn mở bảng âm lượng/tạm dừng.
+- Khi hệ thống bật giảm chuyển động, GIF được thay bằng ảnh tĩnh và hiệu ứng giảm tự động.
+
+Trang chạy bằng HTML/CSS/JS, không cần cài thư viện hay kết nối mạng.
+Có thể đưa toàn bộ nội dung thư mục lên hosting tĩnh để gửi liên kết.
+Lựa chọn cuối chỉ hiển thị trên trang, không gửi về người tạo.
+Nguồn GIF được ghi trong assets/memes/SOURCES.txt. Giấy phép font trong assets/fonts/LICENSE.txt.
